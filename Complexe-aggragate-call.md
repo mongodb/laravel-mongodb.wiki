@@ -1,4 +1,4 @@
-In [Raw Expressions](https://github.com/jenssegers/laravel-mongodb#raw-expressions) you can see how you do some raw call (aka native call). But sometimes it's not so explicit. This age add some extra informations by example
+In [Raw Expressions](https://github.com/jenssegers/laravel-mongodb#raw-expressions) you can see how you do some raw call (aka native call). But sometimes it's not so explicit. This page add some extra informations by example
 
 Here is a practial exemple : 
 I would like to do something like this :
