@@ -27,7 +27,7 @@ And modify the migration to create index for the collection
 
     <?php
 
-        use Illuminate\Database\Schema\Blueprint;
+        use Jenssegers\Mongodb\Schema\Blueprint;
         use Illuminate\Database\Migrations\Migration;
 
         class CreateRecipeFullTextIndex extends Migration
