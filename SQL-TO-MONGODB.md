@@ -1,3 +1,4 @@
+SQL
 ```php
 User::query()->groupByRaw('country_code')
              ->select(['country_code'])
@@ -5,7 +6,7 @@ User::query()->groupByRaw('country_code')
              ->selectRaw('count(if(recharge_count>0,id,null)) as pay_count')
              ->get();
 ```
-
+mongodb
 ```js
 db.getCollection("users").aggregate([
     {
